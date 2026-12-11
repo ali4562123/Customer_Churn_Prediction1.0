@@ -173,3 +173,6 @@ GitHub: [@ali4562123](https://github.com/ali4562123)
 ---
 
 *Customer Churn Prediction — Machine Learning & Interactive Data Dashboard.*
+## Dashboard Preview
+
+![Customer Churn Prediction Dashboard](screenshots/dashboard.png)
